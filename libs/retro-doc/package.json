@@ -31,7 +31,7 @@
     "developer-tools"
   ],
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.6.0"
+    "@anthropic-ai/sdk": "^1.14.0"
   },
   "publishConfig": {
     "access": "public",
